@@ -79,4 +79,12 @@ There are current 6 types of serving.
 * proxy, reverse proxy
 * mirror-intel, served by mirror-intel or s3
 
+caddy-gen is responsible for generating Caddyfile from serving configuration.
+
+There are three highlights in caddy-gen implementation:
+
+* As our mirror service is part of the mirrorz protocol, we made `mirrorz` folder available on CORS.
+* For `redir` repos with `git/` prefix, a special case is handled for `libgit2`. If a user accesses such repo with `libgit2`, it will be served from disk as `libgit2` doesn't support 301/302 redirection. Otherwise, users are redirected to `git.sjtu.edu.cn`, which yields best performance and low latency.
+* caddy-gen supports unified mirror configuration. If a repo is available on `mirror.sjtu.edu.cn/xxx`, and user accesses it at `mirrors.sjtug.sjtu.edu.cn/xxx`, we will redirect them to the corresponding server.
+
 You may refer to current configuration to see how to configure this.
