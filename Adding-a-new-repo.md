@@ -29,6 +29,7 @@ Ask admin role for [https://git.sjtu.edu.cn/sjtug](https://git.sjtu.edu.cn/sjtug
 
 1. Don't create an empty repo. Set up the repo from existing URL. GitLab has a 100M push limit, which makes it impossible to mirror pushing a repo.
 2. Disable devops functionalities and disable master/main branch protection.
+3. We have a total of 5G limit among all our repos on git.sjtu.edu.cn
 
 Then, add an entry in `config.<site>.yaml`, and send a PR. git repos must have a `git/` prefix.
 
