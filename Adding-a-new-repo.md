@@ -50,9 +50,9 @@ make up
 Then, we need to update configuration of lug and caddy.
 
 ```bash
-docker-compose restart lug         # if lug config is changed
-docker-compose restart rsyncd      # if rsyncd config is changed
-docker-compose restart -t 0 caddy  # if Caddyfile is changed
+docker-compose restart lug         # if lug config is modified
+docker-compose restart rsyncd      # if rsyncd config is modified
+docker-compose restart -t 0 caddy  # if Caddyfile is modified
 ```
 
 (It seems that `caddy reload` is broken, so we have to restart caddy instead of reload config with zero downtime.)
