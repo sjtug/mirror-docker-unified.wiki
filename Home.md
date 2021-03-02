@@ -37,7 +37,7 @@ Each server runs the following services.
   * Caddy Web Server, which serves our user.
   * [lug](https://github.com/sjtug/lug). lug is the mirror synchronizing manager for our mirror services.
   * [mirror-intel](https://github.com/sjtug/mirror-intel). mirror-intel is the smart cache proxy service, which will either redirect users to s3, or cache a missing object in the background.
-  * rsyncd, which provides rsync endpoint. Our rsync endpoint is for file listing only. I/O is strictly limited.
+  * rsyncd, which provides rsync endpoint. Our rsync endpoint is for **file listing only**. **I/O is strictly limited.**
   * git-backend, which serves git repositories locally. Note that some requests will be redirected to SJTU git.
   * docker registry (DockerHub + gcr.io, only on Siyuan).
 * Logging and Devops
