@@ -22,7 +22,6 @@ lug will export all properties to environment variable. For example, worker scri
 
 For different types of repos, different configuration fields are used. Generally, you may use boilerplates from existing configurations.
 
-```
 * shell script
   ```yaml
   - type: shell_script
