@@ -12,8 +12,8 @@ For mirror maintainers, we should evaluate:
 1. How to mirror
 2. How much space does it take
 3. Double check are we allowed to mirror
-  * Does the upstream provide an official way to mirror
-  * Does the upstream have existing mirrors
+   * Does the upstream provide an official way to mirror
+   * Does the upstream have existing mirrors
 
 If a mirror request is accepted, we could begin to add this repo to our mirror servers.
 
