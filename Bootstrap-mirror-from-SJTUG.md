@@ -8,5 +8,7 @@ RUST_LOG=info ./mirror-clone --progress --target-type file --file-base-path ~/mi
 # Then, initiate full mirroring
 RUST_LOG=info ./mirror-clone --progress --target-type file --file-base-path ~/mirror-clone/crates.io --file-buffer-path ~/Work/intel_temp --crates-base https://s3.jcloud.sjtu.edu.cn/899a892efef34b1b944a19981040f55b-oss01/crates.io/crates crates-io
 # After that, switch to official upstream
-RUST_LOG=info ./mirror-clone --progress --target-type file --file-base-path ~/mirror-clone/crates.io --file-buffer-path ~/Work/intel_temp  crates-io
+RUST_LOG=info ./mirror-clone --progress --target-type file --file-base-path ~/mirror-clone/crates.io --file-buffer-path ~/Work/intel_temp crates-io
 ```
+
+You may remove `--progress` flag if running as a cron job.
