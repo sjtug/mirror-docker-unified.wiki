@@ -7,7 +7,7 @@ docker-compose restart rsyncd
 docker-compose restart -t 0 caddy
 ```
 
-We force kill caddy because it takes about 30s to gracefully restart, which affects service quality.
+We force kill caddy because it takes about 30s to gracefully restart, which affects new requests.
 
 # How to remove a deprecated repo
 
