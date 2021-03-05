@@ -12,5 +12,5 @@ We force kill caddy because it takes about 30s to gracefully restart, which affe
 # How to remove a deprecated repo
 
 ```
-find <repo> -exec sleep 0.1 \; -delete
+find <repo> -print -exec sleep 0.1 \; -delete
 ```
