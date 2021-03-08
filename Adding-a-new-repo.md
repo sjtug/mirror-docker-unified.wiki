@@ -23,6 +23,16 @@ Add an entry in `config.<site>.yaml`, and send a PR.
 
 If the PR is accepted, don't merge it. Trigger first sync on our mirror server. If it succeeds, we can merge the PR.
 
+To trigger sync, get into the lug container and start the sync process.
+
+```bash
+docker-compose exec lug bash
+export LUG_path=xxxx
+export LUG_source=xxx
+export LUG_xxxx=xxx
+/worker-script/rsync.sh
+```
+
 ## Git repos
 
 Ask admin role for [https://git.sjtu.edu.cn/sjtug](https://git.sjtu.edu.cn/sjtug), and create a repo for the mirror. Note that:
