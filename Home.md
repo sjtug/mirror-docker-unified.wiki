@@ -27,6 +27,16 @@ Besides mirror servers, SJTUG mirror service leverages existing infrastructure o
 * [SJTU NIC S3 service](https://s3.jcloud.sjtu.edu.cn). We store some repositories on SJTU S3 service. We use mirror-clone and mirror-intel to synchronize data to S3 and serve our users respectively.
 * [SJTU Git Service](https://git.sjtu.edu.cn). All git repositories are first cloned to mirror servers, and then pushed to SJTU git. Mirror users still use URLs like `https://mirrors.sjtug.sjtu.edu.cn/git/crates.io-index/` to clone. Our web server will redirect users to SJTU git or directly serve from disk, according to their user agent.
 
+## Identify Mirror Server
+
+SJTUG mirrors share the same frontend codebase. At the end of frontend page, you will see "Siyuan" or "Zhiyuan" mirror.
+
+When accessing data on server, there is a `x-sjtug-mirror-id` header, which indicates which server is used.
+
+When using rsync, mirror id is shown in motd.
+
+Generally, https://mirrors.sjtug.sjtu.edu.cn corresponds to Zhiyuan server, and https://mirror.sjtu.edu.cn corresponds to Siyuan server.
+
 ## Mirror Server Infrastructure
 
 All of our mirror server is deployed and managed with docker-compose. This repo [mirror-docker-unified](https://github.com/sjtug/mirror-docker-unified) stores all configurations of two mirror servers.
